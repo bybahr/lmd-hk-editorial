@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wdth,wght@0,75..125,200..900;1,75..125,200..900&display=swap');
+
+@font-face {
+  font-family: 'Venus Rising';
+  src: url('/hk-editorial/fonts/Venus-Rising-Rg.otf') format('opentype');
+  font-weight: 400;
+  font-display: swap;
+}
+
+.hke {
+  --red: #af272f;
+  --ink: #112228;
+  --mute: #5d6b6f;
+  --line: #dfe4e4;
+  --soft: #f3f5f5;
+  --grey: #c9d1d1;
+  font-family: 'Mona Sans', system-ui, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hke .display {
+  font-family: 'Venus Rising', 'Mona Sans', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.02;
+  text-transform: uppercase;
+}
+
+/* Big numerals: Mona Sans pushed wide and light */
+.hke .numeral {
+  font-family: 'Mona Sans', sans-serif;
+  font-stretch: 125%;
+  font-weight: 250;
+  letter-spacing: -0.04em;
+  line-height: 0.85;
+  font-variant-numeric: lining-nums;
+}
+
+.hke .wide {
+  font-stretch: 112%;
+}
+
+.hke .wrap {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+@media (min-width: 768px) {
+  .hke .wrap {
+    padding-inline: 40px;
+  }
+}
+@media (min-width: 1280px) {
+  .hke .wrap {
+    padding-inline: 64px;
+  }
+}
+
+.hke .ulink {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.35s ease;
+}
+.hke .ulink:hover,
+.hke .ulink:focus-visible {
+  background-size: 100% 1px;
+}
+
+.hke .zoom img {
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.hke .zoom:hover img {
+  transform: scale(1.035);
+}
+
+@keyframes hke-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.hke .progress {
+  transform-origin: left;
+  animation: hke-progress linear forwards;
+}
+
+@keyframes hke-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.hke .fade-in {
+  animation: hke-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes hke-img {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.hke .img-in {
+  animation: hke-img 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hke .noscroll::-webkit-scrollbar {
+  display: none;
+}
+.hke .noscroll {
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hke *,
+  .hke *::before,
+  .hke *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

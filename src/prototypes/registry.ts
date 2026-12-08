@@ -15,4 +15,10 @@ export const prototypes: Prototype[] = [
     summary: 'Starter page. Copy this folder to begin a new prototype.',
     component: lazy(() => import('./example/Page')),
   },
+  {
+    slug: 'hk-editorial',
+    title: 'HK editorial',
+    summary: 'Leyard HK structure and content, set like a design-led firm site: oversized type, big numerals, asymmetric photo layouts.',
+    component: lazy(() => import('./hk-editorial/Page')),
+  },
 ]
